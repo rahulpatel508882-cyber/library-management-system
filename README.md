@@ -109,7 +109,7 @@ Starter Login Credentials : (Make sure to import database collections i.e. userd
 
 ## Tech Stack
 
-**Frontend :** React, Bootstrap
+**Frontend :** React, Tailwind CSS, Bootstrap
 
 **Backend :** Node, Express, MongoDB
 
